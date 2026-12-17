@@ -1,29 +1,34 @@
-<h1 align="center"> Página de Receita 🧁 </h1>
+# Coffee Cupcake Recipe
 
-![image](https://github.com/paulfms/projeto-receita-frontend/assets/15272145/50d5ec91-bd63-4697-b85d-53e6fdfa7f6d)
+**English** · [Português](./README.pt-BR.md) · [Live demo](https://paulfms.github.io/projeto-receita-frontend/)
 
-<p align="center"> Criado no dia 29/05/2024 </p>
+## About
 
-## Sobre
-O Projeto Página de Receita do <b>MBA Fullstack Rocketseat</b>, tem como objetivo aplicar os conhecimentos de HTML e CSS aprendidos em aulas de forma prática.
+A single-page recipe guides the reader from ingredients to the preparation of coffee cupcakes topped with whipped cream.
 
-- Nesse projeto foi utilizado de forma básica:
-- HTML
-- CSS
-- Tags
-- Elementos
-- Atributos
-- Caminhos absolutos e relativos
-- Fontes e textos
-- Cores e fundo
+## Screenshots across devices
 
-## Projeto em produção
+![Coffee Cupcake Recipe · Desktop](./docs/screenshots/desktop.jpg)
 
-- Clique no Link para acessar: https://paulfms.github.io/projeto-receita-frontend/
+| Tablet | Mobile |
+| --- | --- |
+| ![Coffee Cupcake Recipe · Tablet](./docs/screenshots/tablet.jpg) | ![Coffee Cupcake Recipe · Mobile](./docs/screenshots/mobile.jpg) |
 
+## Technologies and structure
 
-## 🎉 Reconhecimento
+| Location | Responsibility |
+| --- | --- |
+| [`index.html`](./index.html) | Contains the recipe image, ingredient list, and preparation sequence in reading order. |
+| [`style.css`](./style.css) | Controls the reading width, typography, spacing, and background. |
 
-Rocketseat e Sirius,
+[Original project notes and acknowledgments](https://github.com/paulfms/projeto-receita-frontend/blob/67d4b1c0e792398b10af257294dbde2a0241e268/README.md)
 
-Agradeço todo o cuidado que a <b> Rocketseat </b> tem em oferecer o melhor em aprendizado em desenvolvimento web e também muito obrigado ao instrutor e orientador <b> Mayk Brito </b> por esse primeiro módulo com conteúdos ricos em conceitos e didática fantástica.
+## How to test locally
+
+From the repository root, serve the files with Python 3 and open <http://localhost:8000>.
+
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+Scroll from the recipe photo to the ingredients and preparation steps. Compare the reading width on a phone and on desktop.
