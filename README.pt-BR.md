@@ -1,6 +1,6 @@
 # Coffee Cupcake Recipe
 
-[English](./README.md) · **Português** · [Demonstração](https://paulfms.github.io/projeto-receita-frontend/)
+[English](./README.md) · **Português** · [Demonstração](https://paulfms.github.io/receita-frontend/)
 
 ## Sobre
 
@@ -21,7 +21,7 @@ Página de receita que conduz o leitor da lista de ingredientes ao preparo de cu
 | [`index.html`](./index.html) | Reúne a foto da receita, a lista de ingredientes e o preparo na ordem de leitura. |
 | [`style.css`](./style.css) | Define a largura de leitura, a tipografia, o espaçamento e o fundo. |
 
-[Notas e agradecimentos originais do projeto](https://github.com/paulfms/projeto-receita-frontend/blob/67d4b1c0e792398b10af257294dbde2a0241e268/README.md)
+[Notas e agradecimentos originais do projeto](https://github.com/paulfms/receita-frontend/blob/67d4b1c0e792398b10af257294dbde2a0241e268/README.md)
 
 ## Como testar localmente
 
